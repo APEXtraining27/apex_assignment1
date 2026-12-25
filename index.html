@@ -1,38 +1,91 @@
+
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hamzeh | Personal Profile</title>
+
+    <style>
+      table, th, td {
+        border: 1px solid black;
+      }
+
+      .city {
+        background-color: tomato;
+        color: white;
+        border: 2px solid black;
+        margin: 20px;
+        padding: 20px;
+      }
+
+      #myheader {
+        background-color: lightblue;
+        color: white;
+        padding: 40px;
+        text-align: center;
+      }
+    </style>
   </head>
+
   <body>
+    <h1 id="myheader">My Portfolio</h1>
 
-    <h1>My Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
 
-    <a href="www.google.com">About</a> 
-    <a href="www.google.com">Skills</a>
-    <a href="www.google.com">Projects</a>
-    <a href="www.google.com">Contact</a>
-    
     <hr>
 
-    <img src="images/profile.jpg" alt="Profile Picture" width="200"> 
-    <h3>About Me</h3>
+    <img src="images/profile.jpg" alt="Profile Picture" width="200">
+
+    <h3 id="about">About Me</h3>
     <p>I am learning web development</p>
-    <h3>Skills</h3>
-    <ul>
+
+    <h3 id="skills">Skills</h3>
+    <ul style="list-style-type: square; color: blue;">
       <li>HTML</li>
       <li>CSS</li>
       <li>JavaScript</li>
     </ul>
-    <h3>Projects</h3>
-    <p>My first portfolio</p>
-    <h3>Contact</h3>
-    <input type="name" placeholder="Name">
-    <input type="email" placeholder="Email">
-    <input type="text" placeholder="Message">
-    <button type="submit">Send</button>
+
+    <h3 id="projects">Projects</h3>
+    <p class="city">My first portfolio</p>
+
+    <h3 id="contact">Contact</h3>
+
+    <form>
+      <input type="text" name="name" placeholder="Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="text" name="message" placeholder="Message" required>
+      <button type="submit">Send</button>
+    </form>
+
+    <br>
     <hr>
+
+    <table style="width: 100%;">
+      <tr>
+        <th style="width: 70%;">Project Name</th>
+        <th>Description</th>
+      </tr>
+
+      <tr style="height: 150px;">
+        <td>Portfolio Website</td>
+        <td>A personal portfolio website to showcase my skills and projects.</td>
+      </tr>
+
+      <tr>
+        <td>To-Do List App</td>
+        <td>A simple to-do list application built with JavaScript.</td>
+      </tr>
+    </table>
+
+    <hr>
+
     <footer>
       <p>Copyright 2026 Hamzeh</p>
     </footer>
